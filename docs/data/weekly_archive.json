@@ -1,8 +1,15 @@
 [
   {
+    "period_start": "2026-08-31",
+    "period_end": "2026-09-06",
+    "paper_count": 4,
+    "title": "Week ending 2026-09-06",
+    "url": "weeks/2026-09-06.html"
+  },
+  {
     "period_start": "2026-08-24",
     "period_end": "2026-08-30",
-    "paper_count": 84,
+    "paper_count": 90,
     "title": "Week ending 2026-08-30",
     "url": "weeks/2026-08-30.html"
   },
