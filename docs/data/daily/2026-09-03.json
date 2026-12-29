@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "uid": "851909cf41708554",
+    "stable_id": "10.1038/s41591-026-04616-y",
+    "source": "MED",
+    "source_id": "42680951",
+    "pmid": "42680951",
+    "pmcid": "",
+    "doi": "10.1038/s41591-026-04616-y",
+    "title": "Antifungal therapy improves microbiome dynamics in inflammatory bowel disease.",
+    "abstract": "Gut fungal dysbiosis has been implicated in inflammatory bowel disease (IBD), yet strategies for targeting the gut mycobiota in IBD remain unexplored. Here we leveraged the observation that Candida albicans strains are shared between the oral cavity and gut in patients with IBD with mild oral thrush, a condition caused by Candida overgrowth, to design a prospective observational study comparing oral antifungal therapy (swish-and-spit nystatin; oral nystatin fungal targeting (ORNT); n = 18) with orogastrointestinal antifungal therapy (fluconazole; gastrointestinal and oral fluconazole fungal targeting (GIFT); n = 35). Among 53 patients with mild-to-moderate ulcerative colitis or Crohn's disease, fluconazole, but not nystatin, effectively reduced intestinal Candida burden and reshaped gut fungal-community composition. Fluconazole treatment was accompanied by increased bacterial diversity, expansion of short-chain fatty-acid-producing taxa, restoration of anti-inflammatory microbial metabolites and durable shifts in cross-kingdom microbial networks. These microbiome and metabolomic changes coincided with improved disease activity indices and a decreased risk of disease progression over the 8-week follow-up period. These findings demonstrate the feasibility of mycobiome-based patient stratification, provide evidence that targeted antifungal therapy can reshape the intestinal microbiota in IBD and establish a framework for implementing antifungal cotherapy in patients with fungal-associated disease manifestations.",
+    "authors": "Pan X, Conroy A, Ngima TS, Mesko M, Morzhanaeva O, Li A, Marino J, Westblade LF, Grier A, Bacher P, Longman RS, Scherl EJ, Iliev ID.",
+    "journal": "Nature medicine",
+    "publication_date": "2026-09-01",
+    "publication_date_parsed": "2026-09-01",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "is_open_access": false,
+    "cited_by_count": 0,
+    "epmc_url": "https://europepmc.org/article/MED/42680951",
+    "doi_url": "https://doi.org/10.1038/s41591-026-04616-y",
+    "matched_by": [
+      "journal",
+      "keyword"
+    ],
+    "keyword_hits": [
+      "intestinal microbiota"
+    ],
+    "journal_hits": [
+      "Nature",
+      "Nature Medicine"
+    ],
+    "first_seen_date": "2026-09-03",
+    "last_seen_date": "2026-09-07",
+    "content_hash": "9de08010b70e6ca8e5db2f62f5fe16204961015b",
+    "late_indexed": true,
+    "screening_status": "completed",
+    "screening_attempts": 4,
+    "screening_last_attempt": "2026-12-20T11:01:07+09:00",
+    "screening_error": "",
+    "summary_status": "completed",
+    "summary_attempts": 1,
+    "summary_last_attempt": "2026-12-29T13:40:22+09:00",
+    "summary_error": "",
+    "category_status": "completed",
+    "category_attempts": 0,
+    "category_last_attempt": "",
+    "category_error": "",
+    "category_version": "2026-07-27-five-research-categories-v1",
+    "screening_method": "gemini",
+    "include": true,
+    "relevance_score": 95,
+    "screening_reason": "Directly examines gut microbiome dynamics, host-microbe interactions, and microbial metabolites in inflammatory bowel disease.",
+    "screening_version": "2026-07-27-gemini-v7-five-categories",
+    "category_id": "gut_microbiome",
+    "category_ja": "腸内細菌",
+    "category_en": "Gut microbiome",
+    "summary_ja": "炎症性腸疾患（IBD）患者53名を対象に、抗真菌薬（ナイスタチンまたはフルコナゾール）の投与が腸内微小生態系および病態に与える影響を評価した前方視的観察研究である。フルコナゾール投与群では腸管内のカンジダ属菌数が減少し、真菌叢の構成が再編された。さらに、フルコナゾール治療に伴い細菌叢の多様性増加、短鎖脂肪酸産生菌の増殖、抗炎症性代謝物の回復が確認され、8週間の観察期間において疾患活動性の改善と病勢進行リスクの低下が観察された。本結果は、真菌を標的とした介入がIBDにおける腸内微小生態系と臨床経過を良好に修飾する可能性を示している。",
+    "summary_en": "In a prospective observational study of 53 patients with inflammatory bowel disease, the authors evaluated targeted antifungal treatments using oral fluconazole versus localized nystatin. Fluconazole effectively reduced intestinal Candida levels, altered fungal composition, increased bacterial diversity, and expanded short-chain fatty acid-producing taxa. These changes correlated with improved disease activity and lower risk of disease progression over 8 weeks of follow-up.",
+    "key_finding_ja": "IBD患者においてフルコナゾールを用いた全身的抗真菌療法は、腸内カンジダを減少させるとともに細菌叢の多様性と短鎖脂肪酸産生菌を増加させ、臨床病態の改善に関連していた。",
+    "why_it_matters_ja": "小規模な前向き観察研究に基づく知見であるため、真菌を標的とした治療戦略の有用性と安全性を確定するにはランダム化比較試験が必要である。",
+    "article_type": "Clinical study",
+    "summary_version": "2026-07-27-gemini-v7-five-categories",
+    "summary_completed_at": "2026-12-29T13:40:22+09:00"
+  }
+]
